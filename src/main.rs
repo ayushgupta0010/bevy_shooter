@@ -1,4 +1,5 @@
 use bevy::prelude::*;
+use game::GamePlugin;
 
 mod audio;
 mod combat;
@@ -19,5 +20,6 @@ fn main() -> AppExit {
             }),
             ..default()
         }))
+        .add_plugins(GamePlugin)
         .run()
 }
